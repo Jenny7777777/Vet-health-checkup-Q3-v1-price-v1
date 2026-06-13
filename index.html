@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 健檢方案・成本與毛利試算</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0e6e6e;--teal-d:#0a4f4f;--teal-l:#e3f0ef;--gold:#c8a23c;--gold-d:#a8842a;--gold-l:#f6edd4;
+--cream:#faf6ec;--cream-2:#f3ecdc;--ink:#2c2a26;--ink-l:#6b675f;--line:#e4ddcc;--accent:#b3402f;--good:#2f8f5b;--warn:#c0533b;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans TC",sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+.page{max-width:900px;margin:0 auto;padding:0 22px 70px}
+h1,h2,h3,h4{font-family:"Noto Serif TC",serif}
+header{background:linear-gradient(135deg,var(--teal-d),var(--teal));color:#fff;padding:40px 0 34px;margin-bottom:30px}
+header .page{padding-bottom:0}
+.brand{display:flex;align-items:center;gap:12px;opacity:.92;font-size:14px;letter-spacing:2px;margin-bottom:12px}
+.brand .dot{width:28px;height:28px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;color:var(--teal-d);font-weight:900}
+header h1{font-size:30px;font-weight:900;letter-spacing:1px}
+header .meta{opacity:.85;margin-top:10px;font-size:14px}
+section{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px;margin-bottom:22px;box-shadow:0 2px 14px rgba(14,110,110,.08)}
+h2{font-size:21px;color:var(--teal-d);border-bottom:2px solid var(--gold);padding-bottom:10px;margin-bottom:16px}
+h3{font-size:17px;color:var(--teal-d);margin:22px 0 10px}
+h3 .sub{font-family:"Noto Sans TC";font-size:13px;color:var(--ink-l);font-weight:500}
+h4{font-size:14px;color:var(--gold-d);margin:16px 0 8px}
+.lead{font-size:14px;color:var(--ink-l);margin-bottom:14px;line-height:1.8}
+.note{font-size:12.5px;color:var(--ink-l);margin-top:10px;background:var(--gold-l);border-left:4px solid var(--gold);border-radius:6px;padding:9px 12px}
+.sub{font-size:12px;color:var(--ink-l);font-weight:400}
+.sub2{color:var(--ink-l);font-weight:400}
+table.t{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0}
+table.t.small{font-size:13px}
+.t th{background:var(--teal-d);color:#fff;font-weight:700;font-size:12.5px;padding:9px 10px;text-align:left}
+.t td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.t .num{text-align:right}
+.t tbody tr:nth-child(even){background:#fcfaf4}
+.t .grp td{background:var(--cream-2);font-weight:700;color:var(--teal-d);font-size:12.5px}
+.t .ind td:first-child{padding-left:24px;color:var(--ink-l)}
+.t .sub-row td{background:var(--teal-l);font-weight:700}
+.t .tot td{background:var(--teal-l);font-weight:700;border-top:2px solid var(--teal)}
+.plan{margin-bottom:26px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.kpi{flex:1;min-width:110px;background:var(--cream-2);border-radius:10px;padding:12px;text-align:center}
+.kpi.gold{background:linear-gradient(135deg,var(--gold-l),#fff);border:1.5px solid var(--gold)}
+.kpi .kl{font-size:12px;color:var(--ink-l)}
+.kpi .kv{font-family:"Noto Serif TC";font-weight:900;font-size:20px;color:var(--teal-d);margin-top:2px}
+.bdg{display:inline-block;font-size:12px;font-weight:700;border-radius:20px;padding:3px 12px}
+.bdg.ok{background:#e3f3ea;color:var(--good)}
+.bdg.no{background:#fbe9e5;color:var(--warn)}
+.concl ul{padding-left:20px}
+.concl li{margin-bottom:10px;font-size:14px}
+.foot{text-align:center;color:var(--ink-l);font-size:12px;margin-top:24px;line-height:1.8}
+@media print{body{background:#fff}section{box-shadow:none;break-inside:avoid;border:1px solid #ccc}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}.t th,.t .grp td,.t .sub-row td,.t .tot td,.kpi.gold,header{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style></head>
+<body>
+<header><div class="page">
+<div class="brand"><span class="dot">慈</span>慈愛動物醫院　LOVING KINDNESS ANIMAL HOSPITAL</div>
+<h1>2026 健檢方案・成本與毛利試算</h1>
+<div class="meta">秋季健檢專案 2026/07/01–2026/09/30　|　全體 14 院　|　試算日期 2026/06/13　|　<b>定案前試算版</b></div>
+</div></header>
+<div class="page">
+<section><h2>一、各院區方案售價（試算）</h2>
+    <p class="lead">本次健檢採固定套組價，售價不因檢驗自選項目而改變（以下為定案前試算）。A 為基礎方案、B 為進階方案（含 1 項檢驗自選，免費內含）。</p>
+    <table class="t">
+    <thead><tr><th>區域</th><th class="num">A 基礎方案</th><th class="num">B 進階方案</th></tr></thead>
+    <tbody><tr><td><b>北部分院</b><div class="sub">台北總院 / 曼哈頓</div></td>
+        <td class="num"><b style="color:var(--accent)">$2,300</b><div class="sub">毛利率 62.6%</div></td>
+        <td class="num"><b style="color:var(--accent)">$3,950</b><div class="sub">毛利率 65.1%–70.6%</div></td></tr><tr><td><b>中南部分院</b><div class="sub">台中 / 台南 等 12 院</div></td>
+        <td class="num"><b style="color:var(--accent)">$1,950</b><div class="sub">毛利率 55.9%</div></td>
+        <td class="num"><b style="color:var(--accent)">$3,750</b><div class="sub">毛利率 61.0%–66.8%</div></td></tr></tbody></table>
+    <p class="note">活動期間 2026/07/01–2026/09/30，全體 14 院同步。方案內容調整中，定案前數據均為試算。</p></section>
+<section><h2>二、血檢套組計價說明（避免單項加總失真）</h2>
+    <p class="lead">CBC＋生化＋電解質 Lyte4 一起檢查時採<b>套組優惠價</b>，低於三項單價加總。故統計與報價一律以套組價計，避免售價灌高、毛利失真。套組成本為三項試劑成本加總。</p>
+    <table class="t">
+    <thead><tr><th>血檢套組</th><th>院區</th><th class="num">若單項加總</th><th class="num">套組優惠價</th><th class="num">省下</th><th class="num">套組成本</th></tr></thead>
+    <tbody><tr><td>Chem10＋CBC＋Lyte4</td><td>北部</td>
+            <td class="num">$800 ＋ $1,400 ＋ $500 = $2,700</td>
+            <td class="num"><b>$2,500</b></td>
+            <td class="num" style="color:var(--accent)">－$200</td>
+            <td class="num">$859.67</td></tr><tr><td>Chem10＋CBC＋Lyte4</td><td>中南部</td>
+            <td class="num">$800 ＋ $1,200 ＋ $500 = $2,500</td>
+            <td class="num"><b>$2,200</b></td>
+            <td class="num" style="color:var(--accent)">－$300</td>
+            <td class="num">$859.67</td></tr><tr><td>Chem15＋CBC＋Lyte4</td><td>北部</td>
+            <td class="num">$800 ＋ $2,000 ＋ $500 = $3,300</td>
+            <td class="num"><b>$3,200</b></td>
+            <td class="num" style="color:var(--accent)">－$100</td>
+            <td class="num">$1,041.34</td></tr><tr><td>Chem15＋CBC＋Lyte4</td><td>中南部</td>
+            <td class="num">$800 ＋ $1,700 ＋ $500 = $3,000</td>
+            <td class="num"><b>$2,800</b></td>
+            <td class="num" style="color:var(--accent)">－$200</td>
+            <td class="num">$1,041.34</td></tr><tr><td>Chem17＋CBC＋Lyte4</td><td>北部</td>
+            <td class="num">$800 ＋ $2,360 ＋ $500 = $3,660</td>
+            <td class="num"><b>$3,560</b></td>
+            <td class="num" style="color:var(--accent)">－$100</td>
+            <td class="num">$1,124.67</td></tr><tr><td>Chem17＋CBC＋Lyte4</td><td>中南部</td>
+            <td class="num">$800 ＋ $2,000 ＋ $500 = $3,300</td>
+            <td class="num"><b>$3,100</b></td>
+            <td class="num" style="color:var(--accent)">－$200</td>
+            <td class="num">$1,124.67</td></tr></tbody></table></section>
+<section><h2>三、A 基礎方案 完整成本與毛利</h2><div class="plan">
+    <h3>A 基礎方案・北部分院 <span class="sub">（台北總院／曼哈頓）　固定售價 $2,300</span></h3>
+    <table class="t"><thead><tr><th>項目</th><th class="num">成本</th><th class="num">售價</th></tr></thead><tbody><tr><td>理學檢查</td><td class="num">$0</td><td class="num">$500</td></tr><tr class="grp"><td colspan="3">血檢套組（CBC＋Chem10＋電解質 Lyte4）— 套組價 $2,500</td></tr><tr class="ind"><td>血液學 CBC (ProCyte Dx)</td><td class="num">$263</td><td class="num sub2">單項 $800</td></tr><tr class="ind"><td>生化 Chem10</td><td class="num">$471.25</td><td class="num sub2">單項 $1,400</td></tr><tr class="ind"><td>電解質 Lyte4</td><td class="num">$125.42</td><td class="num sub2">單項 $500</td></tr><tr class="sub-row"><td>血檢套組小計</td><td class="num"><b>$859.67</b></td><td class="num"><b>$2,500</b></td></tr><tr class="tot"><td><b>方案合計</b></td><td class="num"><b>$859.67</b></td><td class="num"><b>$2,300</b></td></tr></tbody></table>
+    <div class="kpis">
+        <div class="kpi"><div class="kl">固定售價</div><div class="kv">$2,300</div></div>
+        <div class="kpi"><div class="kl">方案成本</div><div class="kv">$859.67</div></div>
+        <div class="kpi"><div class="kl">毛利</div><div class="kv">$1,440</div></div>
+        <div class="kpi gold"><div class="kl">毛利率</div><div class="kv">62.6%</div></div></div></div><div class="plan">
+    <h3>A 基礎方案・中南部分院 <span class="sub">（12 院）　固定售價 $1,950</span></h3>
+    <table class="t"><thead><tr><th>項目</th><th class="num">成本</th><th class="num">售價</th></tr></thead><tbody><tr><td>理學檢查</td><td class="num">$0</td><td class="num">$500</td></tr><tr class="grp"><td colspan="3">血檢套組（CBC＋Chem10＋電解質 Lyte4）— 套組價 $2,200</td></tr><tr class="ind"><td>血液學 CBC (ProCyte Dx)</td><td class="num">$263</td><td class="num sub2">單項 $800</td></tr><tr class="ind"><td>生化 Chem10</td><td class="num">$471.25</td><td class="num sub2">單項 $1,200</td></tr><tr class="ind"><td>電解質 Lyte4</td><td class="num">$125.42</td><td class="num sub2">單項 $500</td></tr><tr class="sub-row"><td>血檢套組小計</td><td class="num"><b>$859.67</b></td><td class="num"><b>$2,200</b></td></tr><tr class="tot"><td><b>方案合計</b></td><td class="num"><b>$859.67</b></td><td class="num"><b>$1,950</b></td></tr></tbody></table>
+    <div class="kpis">
+        <div class="kpi"><div class="kl">固定售價</div><div class="kv">$1,950</div></div>
+        <div class="kpi"><div class="kl">方案成本</div><div class="kv">$859.67</div></div>
+        <div class="kpi"><div class="kl">毛利</div><div class="kv">$1,090</div></div>
+        <div class="kpi gold"><div class="kl">毛利率</div><div class="kv">55.9%</div></div></div></div></section>
+    <section><h2>四、B 進階方案 完整成本與毛利</h2><div class="plan">
+    <h3>B 進階方案・北部分院 <span class="sub">（台北總院／曼哈頓）　固定售價 $3,950</span></h3>
+    <table class="t"><thead><tr><th>項目</th><th class="num">成本</th><th class="num">售價</th></tr></thead><tbody><tr><td>理學檢查</td><td class="num">$0</td><td class="num">$500</td></tr><tr class="grp"><td colspan="3">血檢套組（CBC＋Chem15＋電解質 Lyte4）— 套組價 $3,200</td></tr><tr class="ind"><td>血液學 CBC (ProCyte Dx)</td><td class="num">$263</td><td class="num sub2">單項 $800</td></tr><tr class="ind"><td>生化 Chem15</td><td class="num">$652.92</td><td class="num sub2">單項 $2,000</td></tr><tr class="ind"><td>電解質 Lyte4</td><td class="num">$125.42</td><td class="num sub2">單項 $500</td></tr><tr class="sub-row"><td>血檢套組小計</td><td class="num"><b>$1,041.34</b></td><td class="num"><b>$3,200</b></td></tr><tr class="grp"><td colspan="3">檢驗自選（擇一・免費內含，售價 $0；下表列各選項毛利）</td></tr></tbody></table>
+    <div class="kpis">
+        <div class="kpi"><div class="kl">固定售價</div><div class="kv">$3,950</div></div>
+        <div class="kpi"><div class="kl">核心成本（不含自選）</div><div class="kv">$1,041.34</div></div>
+        <div class="kpi gold"><div class="kl">毛利率區間</div><div class="kv">65.1%–70.6%</div></div></div>
+        <h4>檢驗自選・各選項毛利對照（同一售價 $3,950）</h4>
+        <table class="t small"><thead><tr><th>檢驗自選</th><th class="num">自選成本</th><th class="num">方案總成本</th><th class="num">毛利</th><th class="num">毛利率</th></tr></thead>
+        <tbody><tr><td>犬 4 合 1</td><td class="num">$337.67</td><td class="num">$1,379.01</td><td class="num">$2,571</td><td class="num"><b style="color:var(--teal-d)">65.1%</b></td></tr><tr><td>貓 3 合 1</td><td class="num">$312</td><td class="num">$1,353.34</td><td class="num">$2,597</td><td class="num"><b style="color:var(--teal-d)">65.7%</b></td></tr><tr><td>TT4（甲狀腺）</td><td class="num">$298</td><td class="num">$1,339.34</td><td class="num">$2,611</td><td class="num"><b style="color:var(--teal-d)">66.1%</b></td></tr><tr><td>proBNP（心臟）</td><td class="num">$339</td><td class="num">$1,380.34</td><td class="num">$2,570</td><td class="num"><b style="color:var(--teal-d)">65.1%</b></td></tr><tr style="background:var(--gold-l)"><td>SDMA（早期腎臟）</td><td class="num">$120</td><td class="num">$1,161.34</td><td class="num">$2,789</td><td class="num"><b style="color:var(--teal-d)">70.6%</b></td></tr></tbody></table>
+        <p class="note">自選免費內含、售價固定不變；顧客選成本較高者（proBNP，65.1%）毛利最低、選 SDMA（70.6%）最高。</p></div><div class="plan">
+    <h3>B 進階方案・中南部分院 <span class="sub">（12 院）　固定售價 $3,750</span></h3>
+    <table class="t"><thead><tr><th>項目</th><th class="num">成本</th><th class="num">售價</th></tr></thead><tbody><tr><td>理學檢查</td><td class="num">$0</td><td class="num">$500</td></tr><tr class="grp"><td colspan="3">血檢套組（CBC＋Chem17＋電解質 Lyte4）— 套組價 $3,100</td></tr><tr class="ind"><td>血液學 CBC (ProCyte Dx)</td><td class="num">$263</td><td class="num sub2">單項 $800</td></tr><tr class="ind"><td>生化 Chem17</td><td class="num">$736.25</td><td class="num sub2">單項 $2,000</td></tr><tr class="ind"><td>電解質 Lyte4</td><td class="num">$125.42</td><td class="num sub2">單項 $500</td></tr><tr class="sub-row"><td>血檢套組小計</td><td class="num"><b>$1,124.67</b></td><td class="num"><b>$3,100</b></td></tr><tr class="grp"><td colspan="3">檢驗自選（擇一・免費內含，售價 $0；下表列各選項毛利）</td></tr></tbody></table>
+    <div class="kpis">
+        <div class="kpi"><div class="kl">固定售價</div><div class="kv">$3,750</div></div>
+        <div class="kpi"><div class="kl">核心成本（不含自選）</div><div class="kv">$1,124.67</div></div>
+        <div class="kpi gold"><div class="kl">毛利率區間</div><div class="kv">61.0%–66.8%</div></div></div>
+        <h4>檢驗自選・各選項毛利對照（同一售價 $3,750）</h4>
+        <table class="t small"><thead><tr><th>檢驗自選</th><th class="num">自選成本</th><th class="num">方案總成本</th><th class="num">毛利</th><th class="num">毛利率</th></tr></thead>
+        <tbody><tr><td>犬 4 合 1</td><td class="num">$337.67</td><td class="num">$1,462.34</td><td class="num">$2,288</td><td class="num"><b style="color:var(--teal-d)">61.0%</b></td></tr><tr><td>貓 3 合 1</td><td class="num">$312</td><td class="num">$1,436.67</td><td class="num">$2,313</td><td class="num"><b style="color:var(--teal-d)">61.7%</b></td></tr><tr><td>TT4（甲狀腺）</td><td class="num">$298</td><td class="num">$1,422.67</td><td class="num">$2,327</td><td class="num"><b style="color:var(--teal-d)">62.1%</b></td></tr><tr><td>proBNP（心臟）</td><td class="num">$339</td><td class="num">$1,463.67</td><td class="num">$2,286</td><td class="num"><b style="color:var(--teal-d)">61.0%</b></td></tr><tr style="background:var(--gold-l)"><td>SDMA（早期腎臟）</td><td class="num">$120</td><td class="num">$1,244.67</td><td class="num">$2,505</td><td class="num"><b style="color:var(--teal-d)">66.8%</b></td></tr></tbody></table>
+        <p class="note">自選免費內含、售價固定不變；顧客選成本較高者（proBNP，61.0%）毛利最低、選 SDMA（66.8%）最高。</p></div></section>
+<section><h2>五、毛利彙整總表</h2>
+    <p class="lead">A／B 方案在北部、中南部院區之固定售價與毛利區間一覽。B 方案因檢驗自選免費內含，成本／毛利依顧客所選項目而呈區間（成本最高 proBNP 為毛利下限、SDMA 為上限）。</p>
+    <table class="t"><thead><tr><th>方案</th><th>院區</th><th class="num">固定售價</th><th class="num">成本</th><th class="num">毛利</th><th class="num">毛利率區間</th></tr></thead>
+    <tbody><tr><td><b>A 基礎方案</b></td><td>北部分院<div class="sub">台北/曼哈頓</div></td>
+        <td class="num"><b>$2,300</b></td><td class="num">$859.67</td><td class="num">$1,440</td>
+        <td class="num"><b style="color:var(--teal-d)">62.6%</b></td></tr><tr><td><b>A 基礎方案</b></td><td>中南部分院<div class="sub">12 院</div></td>
+        <td class="num"><b>$1,950</b></td><td class="num">$859.67</td><td class="num">$1,090</td>
+        <td class="num"><b style="color:var(--teal-d)">55.9%</b></td></tr><tr><td><b>B 進階方案</b></td><td>北部分院<div class="sub">台北/曼哈頓</div></td>
+        <td class="num"><b>$3,950</b></td><td class="num">$1,161.34 – $1,380.34</td><td class="num">$2,570 – $2,789</td>
+        <td class="num"><b style="color:var(--teal-d)">65.1% – 70.6%</b></td></tr><tr><td><b>B 進階方案</b></td><td>中南部分院<div class="sub">12 院</div></td>
+        <td class="num"><b>$3,750</b></td><td class="num">$1,244.67 – $1,463.67</td><td class="num">$2,286 – $2,505</td>
+        <td class="num"><b style="color:var(--teal-d)">61.0% – 66.8%</b></td></tr></tbody></table></section>
+<section><h2>六、單項成本／售價總表</h2>
+    <p class="lead">所有項目之單項成本與各院區定價一覽（成本＝115 年新檢驗成本）。血檢套組實際以套組優惠價計（見第二節）。</p>
+    <table class="t small"><thead><tr><th>項目</th><th class="num">成本</th><th class="num">北部售價</th><th class="num">中南部售價</th></tr></thead>
+    <tbody><tr class="grp"><td colspan="4">核心固定</td></tr><tr><td>理學檢查</td><td class="num">$0</td><td class="num">$500</td><td class="num">$500</td></tr><tr><td>血液學 CBC (ProCyte Dx)</td><td class="num">$263</td><td class="num">$800</td><td class="num">$800</td></tr><tr><td>電解質 Lyte4</td><td class="num">$125.42</td><td class="num">$500</td><td class="num">$500</td></tr><tr class="grp"><td colspan="4">生化（血檢套組組成）</td></tr><tr><td>生化 Chem10</td><td class="num">$471.25</td><td class="num">$1,400</td><td class="num">$1,200</td></tr><tr><td>生化 Chem15</td><td class="num">$652.92</td><td class="num">$2,000</td><td class="num">$1,700</td></tr><tr><td>生化 Chem17</td><td class="num">$736.25</td><td class="num">$2,360</td><td class="num">$2,000</td></tr><tr class="grp"><td colspan="4">檢驗自選（擇一・B方案免費內含）</td></tr><tr><td>犬 4 合 1</td><td class="num">$337.67</td><td class="num">$950</td><td class="num">$900</td></tr><tr><td>貓 3 合 1</td><td class="num">$312</td><td class="num">$1,000</td><td class="num">$1,000</td></tr><tr><td>TT4（甲狀腺）</td><td class="num">$298</td><td class="num">$900</td><td class="num">$800</td></tr><tr><td>proBNP（心臟）</td><td class="num">$339</td><td class="num">$1,000</td><td class="num">$900</td></tr><tr><td>SDMA（早期腎臟）</td><td class="num">$120</td><td class="num">$600</td><td class="num">$600</td></tr></tbody></table></section>
+<section class="concl"><h2>七、重點摘要</h2>
+    <ul>
+    <li><b>血檢套組合併計價</b>：CBC＋生化＋電解質採套組優惠價，避免單項加總（每筆灌高 $100–$300）造成售價與毛利失真。</li>
+    <li><b>B 方案毛利受自選成本影響</b>：固定售價下，不論顧客選哪一項免費自選，北部毛利率約 65.1%–70.6%、中南部約 61.0%–66.8%；成本最高的 proBNP 為毛利下限、SDMA 為上限。</li>
+    <li><b>A 方案</b>：北部毛利率 62.6%、中南部 55.9%（中南部較低，係因促銷固定價 $1,950 低於 75 折理論價 $2,025）。</li>
+    <li><b>免費自選政策成本暴露</b>：以 SDMA（成本 $120）對毛利最有利、proBNP（$339）成本最高，兩者於 B 方案毛利率相差約 5–6 個百分點，可作為自選項目組合與採購評估之參考。</li>
+    </ul></section>
+<div class="foot">本試算數據：成本＝115 年（2026）新檢驗成本；售價＝各院區方案固定試算價。內容調整中，定案前僅供試算參考。<br>Let's protect their health together.</div>
+</div>
+</body></html>
